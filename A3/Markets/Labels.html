@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Labels</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="../CSS/Product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+
+  <!-- SEO / Theme color -->
+  <meta name="theme-color" content="#092034">
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../HTML/index.html">
+        <span class="brand-mark" aria-hidden="true"><img src="../assets/Logo1.png" alt="Ameya Perfomatt"></span>
+        
+      </a>
+
+      <nav class="nav">
+        <a href="../HTML/aboutus.html">About</a>
+        <a href="../HTML/index.html#markets">Markets & Solutions</a>
+      
+        <a href="../HTML/careers.php">Careers</a>
+        <a href="../HTML/contactus.php">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header> 
+<body>
+  <section>
+    <div class="container">
+      <h1>Labels</h1>
+      <p class="intro">
+The Label segment and our presence here describes Ameya’s principles perfectly. We bring the best inks which ensure the highest standard of quality and adherence to safety for health and the environment.
+       
+        
+      </div>
+
+      <p class="general-desc">
+Regardless of whether the product is a shower gel, a beverage bottle or skin cream in a tube the printed label or the tube laminate is the face of the product and plays a significant part in its sale. The wide range for the narrow web sector is supplemented by special products for achieving tactile and visual effects. Ameya offers one of the best Inks in the world with complete range be it Water Based or UV or the latest LED Inks for Labels along with all ancillary products be it UV Cleaners, Coatings, or Benzophenone free Varnishes. The focus always remains on Environment and Human Health by offering products with the highest safety standards in the world with one of the best compliance track records. Labels are also a fast growing market which have increased focus on marketing and safety, which is our products forte.
+    </p>
+
+      <div style="text-align: center;">
+        <a href="../HTML/contactus.php" class="cta-btn">Contact Us</a>
+      </div>
+    </div>
+  </section>
+<!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-mark small"><img src="../assets/logo.png" alt="Ameya Perfomatt"></div>
+        <div>
+          <strong>Ameya Perfomatt</strong>
+          <div class="muted">Industrial & specialty chemical solutions</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="../HTML/aboutus.html">About</a>
+        <a href="../HTML/index.html#markets">Markets</a>
+       
+        <a href="../HTML/careers.php">Careers</a>
+        <a href="../HTML/contactus.php">Contact</a>
+      </div>
+
+      <div class="footer-contact">
+        <div>Email: info@ameyaindia.com</div>
+        <div>Phone: 0265 6196600</div>
+        <div class="muted">© <span id="year"></span> Ameya Perfomatt</div>
+      </div>
+    </div>
+  </footer>
+</body>
+<script>
+    // small helper: toggle nav on mobile
+    const toggle = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('.nav');
+
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    const expanded = nav.classList.contains('open');
+    toggle.setAttribute('aria-expanded', expanded);
+  });
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // close nav if open
+          if (nav.classList.contains('open')) nav.classList.remove('open');
+        }
+      });
+    });
+</script>
+</html>

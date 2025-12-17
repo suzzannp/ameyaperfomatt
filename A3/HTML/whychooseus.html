@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Ameya | Ameya Perfomatt</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="../CSS/whychooseus.css">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-- NAV -->
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><img src="../assets/Logo1.png" alt="Ameya Perfomatt"></span>
+      
+    </a>
+
+    <nav class="nav">
+      <a href="aboutus.html">About</a>
+      <a href="index.html#markets">Industries</a>
+      <a href="whychooseus.html">Why Choose Us</a>
+      <a href="careers.php">Careers</a>
+      <a href="contactus.php">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="intro-section">
+    <div class="container">
+      <h1 class="section-title"> <span style="color: white;">Why Choose Us</span></h1>
+      <p>
+We create markets and push boundaries across diversified markets for specialty, innovative products and technologies.
+        </p>
+      </div>
+  </section>
+
+<!-- The Challenge -->
+<section>
+  <h2><span style="color: black;">The Challenge</span></h2>
+  
+  <div class="cards">
+    <div class="card">
+      <i class="fas fa-microchip fa-3x" style="color: #de484e;"></i>
+      <h3>Limited Technology</h3>
+      <p><b>Lack </b>of cutting-edge technologies creates competitive pressures globally.</p>
+    </div>
+     <div class="card">
+      <i class="fas fa-truck-fast fa-3x" style="color: #de484e;"></i>
+      <h3>Supply Gaps</h3>
+      <p><b>Limited</b> access to a steady supply of goods hampers future readiness.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-industry fa-3x" style="color: #de484e;"></i>
+      <h3>Vendor Dependency</h3>
+      <p><b>Over-reliance</b> on 1–2 vendors for critical supplies makes the system vulnerable.</p>
+    </div>
+   
+  </div>
+</section>
+
+<!-- The Solutions -->
+<section>
+  <h2> <span style="color: black;">The Solutions</span></h2>
+  
+  <div class="cards">
+    <div class="card">
+      <i class="fas fa-handshake fa-3x" style="color: #de484e"></i>
+      <h3>Proactive Support</h3>
+      <p>We act ahead of challenges, helping you stay competitive in your market segment.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-puzzle-piece fa-3x" style="color: #de484e"></i>
+      <h3>Gap Bridging</h3>
+      <p>Identifying inefficiencies and filling gaps for long-term sustainable growth.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-lightbulb fa-3x" style="color: #de484e"></i>
+      <h3>Strategic Planning</h3>
+      <p>Providing superior products, resources, and strategies to maximize your potential.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Achievements / Goals -->
+<section class="achievements">
+  <h2>We Help You Achieve Your Goals</h2>
+  <p>Our dedicated team works with you to make sure you have the tools—superior product, time, resources and future readiness—to be the most competitive player in the market.</p>
+  <p>We outline products, technologies, and strategies—ranging from more competition, to local stock points, to technical assistance—to help you achieve maximum potential.</p>
+
+  <div class="counters">
+    <div>
+      <div class="counter">5000+ </div>
+      <div class="counter-label">Clients Served</div>
+    </div>
+    <div>
+      <div class="counter">50+</div>
+      <div class="counter-label">Industry Segments</div>
+    </div>
+    <div>
+      <div class="counter">20+</div>
+      <div class="counter-label">Products Introduced</div>
+    </div>
+     <div>
+      <div class="counter">27+</div>
+      <div class="counter-label">Years of Experience</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="brand-mark small"><img src="../assets/logo.png" alt="Ameya Perfomatt"></div>
+      <div>
+        <strong>Ameya Perfomatt</strong>
+        <div class="muted">Industrial & specialty chemical solutions</div>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <a href="aboutus.html">About</a>
+      <a href="index.html#markets">Markets</a>
+    
+      <a href="careers.php">Careers</a>
+      <a href="contactus.php">Contact</a>
+    </div>
+
+    <div class="footer-contact">
+      <div>Email: info@ameyaindia.com</div>
+      <div>Phone: 0265 6196600</div>
+      <div class="muted">© <span id="year"></span> Ameya Perfomatt</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Update footer year
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+ 
+    // small helper: toggle nav on mobile
+    const toggle = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('.nav');
+
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    const expanded = nav.classList.contains('open');
+    toggle.setAttribute('aria-expanded', expanded);
+  });
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // close nav if open
+          if (nav.classList.contains('open')) nav.classList.remove('open');
+        }
+      });
+    });
+</script>
+
+</body>
+</html>

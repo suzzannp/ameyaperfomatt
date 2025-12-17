@@ -1,0 +1,179 @@
+:root {
+            --bg: #f6f8fb;
+            --bg-alt: #ffffff;
+            --card: #ffffff;
+            --glass: rgba(255, 255, 255, 0.5);
+            --muted: #7d8694;
+            --text: #121417;
+            --accent: #1e3c72;
+            --accent-2: #56ccf2;
+            --glass-border: rgba(255, 255, 255, 0.35);
+            --glass-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+            --radius: 14px;
+            --container: 1200px;
+            --section-space: 48px;
+            --transition: 350ms cubic-bezier(.2, .9, .25, 1);
+            font-size: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        .site-header {
+            background: var(--bg-alt);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .site-header .nav a {
+            margin-left: 1.5rem;
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .site-header .nav a:hover {
+            color: var(--accent);
+        }
+
+        .dashboard-container {
+            max-width: var(--container);
+            margin: auto;
+            padding: var(--section-space) 1rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent);
+        }
+
+        form {
+            background: var(--card);
+            padding: 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--glass-shadow);
+            margin-bottom: var(--section-space);
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-weight: 500;
+            margin-bottom: 0.3rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 0.8rem;
+            border-radius: 8px;
+            border: 1px solid #d1d5db;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--accent);
+            outline: none;
+        }
+
+        button,
+        .btn {
+            cursor: pointer;
+            font-weight: 500;
+            transition: var(--transition);
+            border-radius: var(--radius);
+            padding: 0.6rem 1.2rem;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-2);
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+            color: #fff;
+        }
+
+        .btn-danger {
+            background: #e74c3c;
+            color: #fff;
+        }
+
+        .section-title {
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+            font-size: 1.4rem;
+        }
+
+        .job-list,
+        .contact-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .job-card,
+        .contact-card {
+            background: var(--card);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            box-shadow: var(--glass-shadow);
+        }
+
+        .job-card h3,
+        .contact-card h3 {
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .job-card p,
+        .contact-card p {
+            color: var(--muted);
+            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+        }
+
+        .job-actions {
+            margin-top: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .success {
+            color: green;
+            margin-bottom: 1rem;
+        }
+
+        .error {
+            color: red;
+            margin-bottom: 1rem;
+        }
+      

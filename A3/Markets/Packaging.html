@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Packaging Products</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="../CSS/Product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+
+  <!-- SEO / Theme color -->
+  <meta name="theme-color" content="#092034">
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../HTML/index.html">
+        <span class="brand-mark" aria-hidden="true"><img src="../assets/Logo1.png" alt="Ameya Perfomatt"></span>
+        
+      </a>
+
+      <nav class="nav">
+        <a href="../HTML/aboutus.html">About</a>
+        <a href="../HTML/index.html#markets">Markets & Solutions</a>
+       
+        <a href="../HTML/careers.php">Careers</a>
+        <a href="../HTML/contactus.php">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header> 
+<body>
+  <section>
+    <div class="container">
+      <h1>Packaging</h1>
+      <p class="intro">
+Our Packaging segment is and has been at the forefront of bringing innovative products and technologies for applications in various domains. These niche markets have been developed for which one example would be the development of PUR adhesive in the packaging sector.  </p>
+
+   <div class="flip-grid">
+        <div class="flip-card" tabindex="0" aria-label="Diapers details">
+          <div class="flip-card-inner">
+            <div class="flip-card-face flip-card-front">
+              <div class="card-icon"><img src="../assets/packaging/p1.png" alt="Monocarton"></div>
+              <h3>Monocarton</h3>
+            </div>
+            <div class="flip-card-face flip-card-back">
+              <h3>Monocarton</h3>
+              <p>It is a single-layered and versatile packaging solution for a wide range of products, especially for fast-moving consumer goods (FMCG) like cosmetics, pharmaceuticals, and food items </p>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" aria-label="Sanitary Pads details">
+          <div class="flip-card-inner">
+            <div class="flip-card-face flip-card-front">
+              <div class="card-icon"><img src="../assets/packaging/p2.png" alt="Shipper Carton"></div>
+              <h3>Shipper Carton</h3>
+            </div>
+            <div class="flip-card-face flip-card-back">
+              <h3>Shipper Carton</h3>
+              <p> A durable, corrugated cardboard box designed for the bulk shipping of products</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip-card" tabindex="0" aria-label="Adult Incontinence Products details">
+          <div class="flip-card-inner">
+            <div class="flip-card-face flip-card-front">
+              <div class="card-icon"><img src="../assets/packaging/p3.png" alt="Food Box"></div>
+              <h3>Food Box</h3>
+            </div>
+            <div class="flip-card-face flip-card-back">
+              <h3>Food Box</h3>
+              <p>a container for food storage or transport, a subscription service delivering food items, or a charitable package of food to combat hunger </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div style="text-align: center;">
+        <a href="../HTML/contactus.php" class="cta-btn">Contact Us</a>
+      </div>
+    </div>
+  </section>
+<!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-mark small"><img src="../assets/logo.png" alt="Ameya Perfomatt"></div>
+        <div>
+          <strong>Ameya Perfomatt</strong>
+          <div class="muted">Industrial & specialty chemical solutions</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="../HTML/aboutus.html">About</a>
+        <a href="../HTML/index.html#markets">Markets</a>
+     
+        <a href="../HTML/careers.php">Careers</a>
+        <a href="../HTML/contactus.php">Contact</a>
+      </div>
+
+      <div class="footer-contact">
+        <div>Email: info@ameyaindia.com</div>
+        <div>Phone: 0265 6196600</div>
+        <div class="muted">© <span id="year"></span> Ameya Perfomatt</div>
+      </div>
+    </div>
+  </footer> 
+</body>
+<script>
+    // small helper: toggle nav on mobile
+    const toggle = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('.nav');
+
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    const expanded = nav.classList.contains('open');
+    toggle.setAttribute('aria-expanded', expanded);
+  });
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // close nav if open
+          if (nav.classList.contains('open')) nav.classList.remove('open');
+        }
+      });
+    });
+</script>
+</html>
